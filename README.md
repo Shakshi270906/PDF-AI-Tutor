@@ -40,7 +40,4 @@ A Retrieval-Augmented Generation (RAG) project that answers questions using info
 python main.py
 ```
 
-The current version runs a test question defined in `main.py`. The project is a prototype, and answer quality depends on the PDF content and model availability.
-
-## Security
-Keep your `.env` file private. Do not upload API keys or other secrets to GitHub.
+The current version runs a test question defined in `main.py`. The project is a prototype, and answer quality depends on the PDF content and model availability
